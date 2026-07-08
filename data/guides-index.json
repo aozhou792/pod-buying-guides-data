@@ -1,0 +1,27 @@
+{
+  "dataset": "pod-buying-guides",
+  "version": "1.0.0",
+  "lastUpdated": "2026-07-08",
+  "baseUrl": "https://podpickguide.com",
+  "totalGuides": 18,
+  "guides": [
+    { "slug": "sp2s-pod-flavor-guide", "title": "SP2S 32 款完整評測", "category": "Flavour Guide", "dateIso": "2026-04-03", "featured": true },
+    { "slug": "how-to-pick-first-pod-flavor", "title": "第一次買煙彈怎麼選", "category": "Beginner", "dateIso": "2026-05-10", "featured": true },
+    { "slug": "sp2s-gen1-vs-gen2-pods", "title": "SP2S 一代 vs 二代", "category": "Comparison", "dateIso": "2026-05-08", "featured": true },
+    { "slug": "beginner-pod-flavors-2026", "title": "2026 新手口味排行", "category": "Beginner", "dateIso": "2026-05-20", "featured": false },
+    { "slug": "sp2s-vs-lana-pod-how-to-choose", "title": "SP2S vs LANA", "category": "Comparison", "dateIso": "2026-05-18", "featured": false },
+    { "slug": "disposable-vs-refillable-pods", "title": "拋棄式 vs 換彈式", "category": "Comparison", "dateIso": "2026-05-05", "featured": false },
+    { "slug": "identify-counterfeit-pods", "title": "辨別假煙彈", "category": "Comparison", "dateIso": "2026-05-16", "featured": false },
+    { "slug": "tea-and-dessert-pod-flavors", "title": "茶飲甜點系", "category": "Flavour Guide", "dateIso": "2026-04-15", "featured": false },
+    { "slug": "seasonal-pod-flavor-guide", "title": "季節口味", "category": "Flavour Guide", "dateIso": "2026-05-22", "featured": false },
+    { "slug": "pod-no-flavor-or-burned-taste", "title": "沒味道糊味", "category": "Usage Tips", "dateIso": "2026-05-15", "featured": false },
+    { "slug": "pod-leaking-troubleshooting", "title": "漏油排查", "category": "Usage Tips", "dateIso": "2026-05-01", "featured": false },
+    { "slug": "pod-gurgling-spitback-fix", "title": "咕噜炸油", "category": "Usage Tips", "dateIso": "2026-05-12", "featured": false },
+    { "slug": "pod-storage-shelf-life", "title": "保存效期", "category": "Usage Tips", "dateIso": "2026-04-28", "featured": false },
+    { "slug": "how-often-replace-pod-cartridge", "title": "多久換一次", "category": "Usage Tips", "dateIso": "2026-05-14", "featured": false },
+    { "slug": "bring-vape-to-japan-korea", "title": "日韓旅行", "category": "Travel", "dateIso": "2026-05-19", "featured": false },
+    { "slug": "airport-vaping-guide", "title": "機場規定", "category": "Travel", "dateIso": "2026-03-27", "featured": false },
+    { "slug": "diy-e-liquid-guide", "title": "DIY 煙油", "category": "Knowledge", "dateIso": "2026-03-27", "featured": false },
+    { "slug": "coolness-and-sweetness-guide", "title": "涼度甜度", "category": "Beginner", "dateIso": "2026-04-20", "featured": false }
+  ]
+}
